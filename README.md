@@ -1,2 +1,2 @@
-# ns-study-lab
+# index
 My personal academic study app
