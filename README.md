@@ -1,2 +1,2 @@
-# index.html
+# NS-STUDY-LAB
 My personal academic study app
